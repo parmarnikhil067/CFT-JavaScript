@@ -1,0 +1,21 @@
+function moveZeros(arr) {
+    let result = [];
+    let zeroCount = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] === 0) {
+            zeroCount++;
+        } else {
+            result.push(arr[i]);
+        }
+    }
+
+    while (zeroCount > 0) {
+        result.push(0);
+        zeroCount--;
+    }
+
+    return result;
+}
+
+console.log(moveZeros([0, 1, 0, 3, 12]));
